@@ -16,3 +16,5 @@ Visual Studio Code (or another IDE): `https://code.visualstudio.com/download`
 2. Unzip the compressed file to your computer
 3. Click on the "Extensions" tab on the left bar.
 ![Setup Project Repository Guide Image 01](https://github.com/jonathanmajh/iko_reliability/assets/93680593/7e219a64-c643-45fb-970d-7f45037e9387)
+4. Search and install the Dart and Flutter extensions by Dart Code
+![Setup Project Repository Guide Image 02](https://github.com/jonathanmajh/iko_reliability/assets/93680593/6ab1068c-abd0-4399-811b-76d425de2468)
