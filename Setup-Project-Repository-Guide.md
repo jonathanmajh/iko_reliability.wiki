@@ -7,7 +7,7 @@ Instructions on how to set up your computer to work on the source code. If you h
 - Basic computer knowledge (i.e. file/folder paths, file extensions, etc.)
 
 # Installations
-[Flutter v3.10.6 SDK](https://docs.flutter.dev/release/archive?tab=windows)
+[Flutter v3.10.6 SDK](https://docs.flutter.dev/release/archive?tab=windows)\n
 [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/?q=build+tools+for+visual+studio#build-tools-for-visual-studio-2022)
 [Git (portable)](https://git-scm.com/download/win)
 [Visual Studio Code](https://code.visualstudio.com/download) (or another IDE)
