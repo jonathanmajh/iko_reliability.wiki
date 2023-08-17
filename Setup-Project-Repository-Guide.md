@@ -1,5 +1,5 @@
 # Introduction
-Instructions on how to set up your computer to work on the source code. If you have experience with Git and Flutter, skip this guide. To work on the project, you will require git, Flutter SDK v3.10.6, Visual Studio Build Tools, and a Dart/Flutter compatible IDE.
+Instructions on how to set up your computer to work on the source code. If you have experience with Git and Flutter, just look at the [overview](https://github.com/jonathanmajh/iko_reliability/wiki/Setup-Project-Repository-Guide/Overview). To work on the project, you will require git, Flutter SDK v3.10.6, Visual Studio Build Tools, and a Dart/Flutter compatible IDE.
 
 # Prerequisites
 - Valid GitHub account
@@ -7,10 +7,17 @@ Instructions on how to set up your computer to work on the source code. If you h
 - Basic computer knowledge (i.e. file/folder paths, file extensions, Windows Search, etc.)
 
 # Installations
-[Flutter v3.10.6 SDK](https://docs.flutter.dev/release/archive?tab=windows)<br />
-[Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/?q=build+tools+for+visual+studio#build-tools-for-visual-studio-2022)<br />
-[Git (portable)](https://git-scm.com/download/win)<br />
-[Visual Studio Code](https://code.visualstudio.com/download) (or another IDE)<br />
+ - [Flutter v3.10.6 SDK](https://docs.flutter.dev/release/archive?tab=windows)<br />
+ - [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/?q=build+tools+for+visual+studio#build-tools-for-visual-studio-2022)<br />
+ - [Git (portable)](https://git-scm.com/download/win)<br />
+ - [Visual Studio Code](https://code.visualstudio.com/download) (or another IDE)<br />
+
+# Overview
+ - Install VSCode
+ - Install Visual Studio Build Tools
+ - Install and setup git
+ - Install and setup Flutter SDK version 3.10.6
+ - Turn on developer mode
 
 # Setting Up Visual Studio Code (VSCode)
 1. Download the x64 .zip version of [VSCode](https://code.visualstudio.com/download).<br />
@@ -46,6 +53,11 @@ Instructions on how to set up your computer to work on the source code. If you h
 3. Run the downloaded installer. This will require admin rights (contact IT).<br />
 4. Install the build tools. Make sure to include the "Desktop Development with C++" package.<br />
 ![Setup Project Repository Guide Image 11](https://github.com/jonathanmajh/iko_reliability/assets/93680593/873e1e47-b83c-407a-a7b2-ea4fa7611193)
+
+# Turn on Developer Mode
+1. Search and select "Developer Settings" on Windows Search.<br />
+2. Turn on Developer Mode (requires admin rights).<br />
+![Setup Project Repository Guide Image 12](https://github.com/jonathanmajh/iko_reliability/assets/93680593/1f4c1705-41b6-45ad-a8e2-e38bb56b3a56)
 
 # Forking Repository and Cloning to Local
 1. On GitHub go to the [Code](https://github.com/jonathanmajh/iko_reliability) page of the repository.
