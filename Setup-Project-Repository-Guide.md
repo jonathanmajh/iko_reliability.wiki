@@ -24,7 +24,6 @@ Visual Studio Code (or another IDE): `https://code.visualstudio.com/download`
 1. On windows search, search up "path". Select the option "Edit environment variables for your account".
 ![Setup Project Repository Guide Image 03](https://github.com/jonathanmajh/iko_reliability/assets/93680593/9b8d6f05-6775-454e-9ba0-1110bce5e39d)
 2. Edit the "Path" variable.
-
 ![Setup Project Repository Guide Image 04](https://github.com/jonathanmajh/iko_reliability/assets/93680593/91148f2d-efa2-4677-9e4e-5692e226ee60)
 3. Click "New" and paste your path to a new line.
 ![Setup Project Repository Guide Image 05](https://github.com/jonathanmajh/iko_reliability/assets/93680593/1b5e1d6c-c5fb-47f8-9be6-cadda6afcfc0)
