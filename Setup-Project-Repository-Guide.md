@@ -14,7 +14,7 @@ Instructions on how to set up your computer to work on the source code. If you h
 
 # Setting Up Visual Studio Code (VSCode)
 1. Download the x64 .zip version of [VSCode](https://code.visualstudio.com/download).<br />
-2. Unzip the compressed file into a local directory.<br />
+2. Unzip the compressed file into a local directory (e.g. Documents folder).<br />
 3. Click on the "Extensions" tab on the left bar.<br />
 ![Setup Project Repository Guide Image 01](https://github.com/jonathanmajh/iko_reliability/assets/93680593/7e219a64-c643-45fb-970d-7f45037e9387)<br />
 4. Search and install the Dart and Flutter extensions by Dart Code.<br />
@@ -22,7 +22,7 @@ Instructions on how to set up your computer to work on the source code. If you h
 
 # Setting Up Git
 1. Download [64-bit Git for Windows Portable](https://git-scm.com/download/win). Use portable version to bypass admin requirements.<br />
-2. Run the installer and choose to install in a local directory.<br />
+2. Run the installer and choose to install in a local directory (e.g. Documents folder).<br />
 3. Open the installed "git" folder and copy the path to the "bin" folder. The path should look like `C:\PATH\TO\git\bin`.<br />
 4. [Add the path to environment variables](https://github.com/jonathanmajh/iko_reliability/wiki/Setup-Project-Repository-Guide#adding-path-to-environment-variables).<br />
 5. Open a command prompt. You can find it by searching up "cmd" on Windows Search.<br />
