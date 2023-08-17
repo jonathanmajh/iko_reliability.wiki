@@ -64,7 +64,7 @@ Instructions on how to set up your computer to work on the source code. If you h
 11. Open a new terminal and run `flutter pub get`. Setup is complete.<br />
 ![Setup Project Repository Guide Image 10](https://github.com/jonathanmajh/iko_reliability/assets/93680593/b60c7059-b319-41b6-84f8-c36d81738ec8)
 
-# Adding Path to Environment Variables
+# Adding Paths to Environment Variables
 1. On Windows Search, search up "path". Select the option "Edit environment variables for your account".<br />
 ![Setup Project Repository Guide Image 03](https://github.com/jonathanmajh/iko_reliability/assets/93680593/9b8d6f05-6775-454e-9ba0-1110bce5e39d)<br />
 2. Edit the "Path" variable.<br />
