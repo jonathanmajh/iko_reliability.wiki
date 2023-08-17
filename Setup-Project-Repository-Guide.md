@@ -71,4 +71,4 @@ Instructions on how to set up your computer to work on the source code. If you h
 ![Setup Project Repository Guide Image 04](https://github.com/jonathanmajh/iko_reliability/assets/93680593/91148f2d-efa2-4677-9e4e-5692e226ee60)<br />
 3. Click "New" and paste your path to a new line.<br />
 ![Setup Project Repository Guide Image 05](https://github.com/jonathanmajh/iko_reliability/assets/93680593/1b5e1d6c-c5fb-47f8-9be6-cadda6afcfc0)<br />
-4. Click "Ok" to close window and save changes.
+4. Click "OK" to close window and save changes.
