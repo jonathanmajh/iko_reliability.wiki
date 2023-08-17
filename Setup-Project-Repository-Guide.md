@@ -57,7 +57,8 @@ Instructions on how to set up your computer to work on the source code. If you h
 # Turn on Developer Mode
 1. Search and select "Developer Settings" on Windows Search.<br />
 2. Turn on Developer Mode (requires admin rights).<br />
-![Setup Project Repository Guide Image 12](https://github.com/jonathanmajh/iko_reliability/assets/93680593/1f4c1705-41b6-45ad-a8e2-e38bb56b3a56)
+![Setup Project Repository Guide Image 13](https://github.com/jonathanmajh/iko_reliability/assets/93680593/898de02a-6d99-442d-ac8b-0673df387833)
+
 
 # Forking Repository and Cloning to Local
 1. On GitHub go to the [Code](https://github.com/jonathanmajh/iko_reliability) page of the repository.
