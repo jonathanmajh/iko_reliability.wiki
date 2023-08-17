@@ -28,3 +28,6 @@ Visual Studio Code (or another IDE): `https://code.visualstudio.com/download`
 3. Click "New" and paste your path to a new line.
 ![Setup Project Repository Guide Image 05](https://github.com/jonathanmajh/iko_reliability/assets/93680593/1b5e1d6c-c5fb-47f8-9be6-cadda6afcfc0)
 4. Click "Ok" to close window and save changes.
+
+# Installing Git
+1. Download [64-bit Git for Windows Portable](https://github.com/git-for-windows/git/releases/download/v2.41.0.windows.3/PortableGit-2.41.0.3-64-bit.7z.exe)
