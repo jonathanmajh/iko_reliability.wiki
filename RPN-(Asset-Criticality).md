@@ -1,8 +1,12 @@
 # RPN Calculation
 # RPN Priority Calculation
-To use asset RPN to calculate asset priority, possible priority values are classified into RPN ranges (e.g. Very low <= 100, 100 < low < = 200). These ranges are calculated using `rpnDistRange(rpnList, rpnPercentDist)`:
+To use asset RPN to calculate asset priority, possible priority values are classified
+into RPN ranges (e.g. Very low <= 100, 100 < low < = 200). These ranges are calculated using `rpnDistRange(rpnList, rpnPercentDist)`:
 ```
-//Calculates the maximum RPN value for an asset priority group according to the target asset priority group distributions given by a list from least to greatest asset priority (very low to very high). Returns a list of the maximum RPN value (inclusive) for RPN priority groups from low to high.
+//Calculates the maximum RPN value for an asset priority group according
+//to the target asset priority group distributions given by a list
+//from least to greatest asset priority (very low to very high). Returns a 
+//list of the maximum RPN value (inclusive) for RPN priority groups from low to high.
 
 rpnList = list of rpns
 percentDist = list of target percent distributions from least to greatest priority
