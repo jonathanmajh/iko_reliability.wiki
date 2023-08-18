@@ -9,6 +9,8 @@ Settings from the `SettingsNotifier` can be accessed using `SettingsNotifier.cur
 ## Changing Settings
 Setting values in the `SettingsNotifier` can be changed using `SettingsNotifier.changeSettings(newSettings)`, where `newSettings` is a Map of changes to be made. Each entry in `newSettings` is written in the form of `{APPLICATION_SETTING: NEW_VALUE}`. Changes to the settings will be saved back into the database.
 ## Listening to Settings
-Make widgets listen to settings to make them rebuild when settings are changed. To rebuild a widget when any setting is changed, use `context.read<SettingsNotifier>
+Make widgets listen to settings to make them rebuild when settings are changed. To rebuild a widget when any setting is changed, use `context.read<SettingsNotifier>()` or `Provider.of<SettingsNotifier>(context, listen:true)` inside a builder or build funciton. To rebuild a widget when a specific setting is changed, use `context.select<SettingsNotifier, T>((settingsNotifier) => settingsNotifier.currentSetttings[ApplicationSetting.someSetting]` instead, where `T` is the datatype for `settingsNotifier.currentSettings[ApplicationSetting.someSetting]`.
+# ProcessStateNotifier
+A ChangeNotifier used to keep track of the ongoing tasks and processes in the application (e.g. saving, loading, exporting, http requests) to prevent errors from user intervention. The app should ignore user input when the system is loading from the database and provide warnings when user tries to exit the app when there are unsaved changes. The ProcessStateNotifier class is defined in `lib\admin\process_state_notifier.dart`. _Currently not fully implemented._
 # RPN Calculation
-The risk priority number (RPN) for assets are calculated with the formula `system score * breakdown frequency * breakdown impact`. 
+The risk priority number (RPN) for assets are calculated with the formula `system score * breakdown frequency * breakdown impact`. The rpn ar
