@@ -1,7 +1,9 @@
 # RPN Calculation
+The formula to calculate RPNs is `system score * breakdown frequency * breakdown impact`. The formula is located in `lib\criticality\functions.dart`.
 # RPN Priority Calculation
 To use asset RPN to calculate asset priority, possible priority values are classified
-into RPN ranges (e.g. Very low <= 100, 100 < low < = 200). These ranges are calculated using `rpnDistRange(rpnList, rpnPercentDist)`:
+into RPN ranges (e.g. Very low <= 100, 100 < low < = 200). These ranges are calculated using `rpnDistRange(rpnList, rpnPercentDist)`.
+Pseudocode (without efficiency boosting steps or case checking):
 ```
 //Calculates the maximum RPN value for an asset priority group according
 //to the target asset priority group distributions given by a list
@@ -38,3 +40,4 @@ FOR(i = 0; i < percentDistribution.length, i++)
 
 return result
 ```
+_Currently algorithm does not check for duplicates when finding rpn priority ranges. Only one check is done at the end before returning the results._
