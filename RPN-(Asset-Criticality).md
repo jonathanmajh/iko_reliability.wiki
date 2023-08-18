@@ -9,32 +9,32 @@ into RPN ranges (e.g. Very low <= 100, 100 < low < = 200). These ranges are calc
 //list of the maximum RPN value (inclusive) for RPN priority groups from low to high.
 
 rpnList = list of rpns
-percentDist = list of target percent distributions from least to greatest priority
+percentDistribution = list of target percent distributions from least to greatest priority
 FOR rpn IN rpnList
 	IF rpn <= 0
 		REMOVE rpn from rpnList
 SORT rpnList from least to greatest
 results = []
-targetDist = 0
-FOR(i = 0; i < percentDist.length, i++)
-	targetDist += percentDist[i]
-	index = round(rpnList.length * targetDist) - 1
-	diff = targetDist - (rpnList.length - index - 1)/list.length
+targetDistribution = 0
+FOR(i = 0; i < percentDistribution.length, i++)
+	targetDistribution += percentDistribution[i]
+	index = round(rpnList.length * targetDistribution) - 1
+	diff = targetDistribution - (rpnList.length - index - 1)/list.length
 	IF count(rpnList[index] in rpnList) > 1
-		indexDwn = rpnList.firstIndexOf(rpnList[index])
-		tempDiff = targetDist - (rpnList.length - indexDwn - 1)/list.length
-		IF(tempDiff < diff && indexDwn != -1)
+		firstIndex = rpnList.firstIndexOf(rpnList[index])
+		tempDiff = targetDistribution - (rpnList.length - firstIndex- 1)/list.length
+		IF(tempDiff < diff && firstIndex != -1)
 			diff = tempDiff
-			index = indexDwn	
-		indexUp = rpnList.lastIndexOf(rpnList[index])
-		tempDiff = targetDist - (rpnList.length - indexUp - 1)/list.length
-		IF(tempDiff < diff && indexUp != -1)
+			index = firstIndex	
+		lastIndex = rpnList.lastIndexOf(rpnList[index])
+		tempDiff = targetDist - (rpnList.length - lastIndex - 1)/list.length
+		IF(tempDiff < diff && lastIndex!= -1)
 			diff = tempDiff
-			index = indexUp
+			index = lastIndex
 	result.append(rpnList[index]
 	
-	FOR(j = i; j < percentDist.length, j++)
-		percentDist[j] += diff / (percentDist.length - i - 1)
+	FOR(j = i; j < percentDistribution.length, j++)
+		percentDistribution[j] += diff / (percentDistribution.length - i - 1)
 
 return result
 ```
