@@ -1,3 +1,4 @@
+Various Providers/ChangeNotifiers used throughout the application.
 # SettingsNotifier (Application Settings)
 Various user settings for the application. They are saved in the database.
 ## Creating New Settings
